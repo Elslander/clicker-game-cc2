@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/reset.css">
+    <link rel="stylesheet" href="./css/style.css">
+    <title>Clicker Game</title>
+</head>
+
+<body>
+    <div class="game">
+        <div class="sun">sun</div>
+        <div class="tank">
+            <!-- <progress class="points__tank" name="points" value="0" max="100"></progress>
+            <p class="points">0</p> -->
+            <div class="tank__content"></div>
+            <div class="tank__casing"></div>
+        </div>
+        <div class="upgrades">upgrades</div>
+        <div class="links">
+            <div class="link1">
+                <button class="upgrades" popovertarget="upgradesPopover">Upgrades</button>
+                <div class="popover upgrades-popup" id="upgradesPopover" popover>
+                    <div class="options">
+                        <button class="upgrade tank-upgrade">Increase Tank Capacity</button>
+                        <button class="upgrade click-upgrade">Increase Click Amount</button>
+                    </div>
+                </div>
+            </div>
+            <div class="link2">link2</div>
+            <div class="link3">
+                <button class="reset">Reset</button>
+            </div>
+        </div>
+    </div>
+    <audio class="background__audio" muted autoplay loop>
+        <source src="./assets/rain-sound-188158.mp3" type="audio/ogg">
+    </audio>
+    <script src="./js/script.js"></script>
+</body>
+
+</html>
